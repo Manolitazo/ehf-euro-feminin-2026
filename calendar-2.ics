@@ -1,0 +1,2717 @@
+BEGIN:VCALENDAR
+PRODID:-//github.com/ical-org/ical.net//NONSGML ical.net 5.2.3//EN
+VERSION:2.0
+BEGIN:VEVENT
+DESCRIPTION:\nFrance vs. Poland\nWomen’s EHF EURO 2026\nFinal Tournament\
+ nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/2026120101010
+ 26/France-Poland/
+DTEND:20261205T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261205T170000Z
+SEQUENCE:0
+SUMMARY:France vs. Poland
+UID:6892563e-3cf2-4365-8a6f-3e1afe53e996
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nSpain vs. Greece\nWomen’s EHF EURO 2026\nFinal Tournament\n
+ https://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010101
+ 6/Spain-Greece/
+DTEND:20261205T173000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261205T153000Z
+SEQUENCE:0
+SUMMARY:Spain vs. Greece
+UID:64a8deca-dc7f-4d8f-aa6d-4ff4150e5048
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nMontenegro vs. Iceland\nWomen’s EHF EURO 2026\nFinal Tourna
+ ment\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201
+ 0101004/Montenegro-Iceland/
+DTEND:20261205T183000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261205T163000Z
+SEQUENCE:0
+SUMMARY:Montenegro vs. Iceland
+UID:4e94e952-bd97-40fe-ac4b-b7668b88dcab
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nFaroe Islands vs. Ukraine\nWomen’s EHF EURO 2026\nFinal Tou
+ rnament\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261
+ 2010101025/FaroeIslands-Ukraine/
+DTEND:20261205T213000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261205T193000Z
+SEQUENCE:0
+SUMMARY:Faroe Islands vs. Ukraine
+UID:48e25054-5508-4451-b8c2-0a52627a9071
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nDenmark vs. Türkiye\nWomen’s EHF EURO 2026\nFinal Tourname
+ nt\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/2026120101
+ 01015/Denmark-Türkiye/
+DTEND:20261205T200000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261205T180000Z
+SEQUENCE:0
+SUMMARY:Denmark vs. Türkiye
+UID:8675169a-5a9b-4ace-a2d3-29be86d0a006
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nHungary vs. Slovenia\nWomen’s EHF EURO 2026\nFinal Tourname
+ nt\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/2026120101
+ 01003/Hungary-Slovenia/
+DTEND:20261205T210000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261205T190000Z
+SEQUENCE:0
+SUMMARY:Hungary vs. Slovenia
+UID:792d599f-8b6b-412f-bef0-77abc9627c20
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nSweden vs. Slovakia\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1033/Sweden-Slovakia/
+DTEND:20261206T163000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261206T143000Z
+SEQUENCE:0
+SUMMARY:Sweden vs. Slovakia
+UID:ab637cfa-a638-4962-baf3-fa765348da41
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nGermany vs. Serbia\nWomen’s EHF EURO 2026\nFinal Tournament
+ \nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/202612010101
+ 034/Germany-Serbia/
+DTEND:20261206T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261206T170000Z
+SEQUENCE:0
+SUMMARY:Germany vs. Serbia
+UID:63ebfd50-970b-493c-ab95-29992224f20d
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nCzechia vs. Croatia\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1022/Czechia-Croatia/
+DTEND:20261206T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261206T170000Z
+SEQUENCE:0
+SUMMARY:Czechia vs. Croatia
+UID:ec173f77-5619-427d-9515-2b973c301670
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nRomania vs. North Macedonia\nWomen’s EHF EURO 2026\nFinal T
+ ournament\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/202
+ 612010101010/Romania-NorthMacedonia/
+DTEND:20261206T183000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261206T163000Z
+SEQUENCE:0
+SUMMARY:Romania vs. North Macedonia
+UID:ed44f70d-49fd-43d6-9fbc-766f6d3f9e12
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nNetherlands vs. Austria\nWomen’s EHF EURO 2026\nFinal Tourn
+ ament\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/2026120
+ 10101021/Netherlands-Austria/
+DTEND:20261206T213000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261206T193000Z
+SEQUENCE:0
+SUMMARY:Netherlands vs. Austria
+UID:16773f63-a03e-454b-8fff-51d4c5a40279
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nNorway vs. Switzerland\nWomen’s EHF EURO 2026\nFinal Tourna
+ ment\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201
+ 0101009/Norway-Switzerland/
+DTEND:20261206T210000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261206T190000Z
+SEQUENCE:0
+SUMMARY:Norway vs. Switzerland
+UID:37e8d192-e36a-4a33-ad50-e97278e459ed
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nPoland vs. Ukraine\nWomen’s EHF EURO 2026\nFinal Tournament
+ \nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/202612010101
+ 028/Poland-Ukraine/
+DTEND:20261207T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261207T170000Z
+SEQUENCE:0
+SUMMARY:Poland vs. Ukraine
+UID:dabf90ab-b319-4a3d-9c64-555c43219b4e
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nSlovenia vs. Montenegro\nWomen’s EHF EURO 2026\nFinal Tourn
+ ament\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/2026120
+ 10101006/Slovenia-Montenegro/
+DTEND:20261207T183000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261207T163000Z
+SEQUENCE:0
+SUMMARY:Slovenia vs. Montenegro
+UID:597cfea5-838b-41a0-898f-99a5b9c70848
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nTürkiye vs. Spain\nWomen’s EHF EURO 2026\nFinal Tournament
+ \nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/202612010101
+ 018/Türkiye-Spain/
+DTEND:20261207T173000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261207T153000Z
+SEQUENCE:0
+SUMMARY:Türkiye vs. Spain
+UID:f930456d-f943-46d4-abdc-265aa25b08f0
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nFrance vs. Faroe Islands\nWomen’s EHF EURO 2026\nFinal Tour
+ nament\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/202612
+ 010101027/France-FaroeIslands/
+DTEND:20261207T213000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261207T193000Z
+SEQUENCE:0
+SUMMARY:France vs. Faroe Islands
+UID:a94e9dda-95b1-4088-a5f9-1158f7075090
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nGreece vs. Denmark\nWomen’s EHF EURO 2026\nFinal Tournament
+ \nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/202612010101
+ 017/Greece-Denmark/
+DTEND:20261207T200000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261207T180000Z
+SEQUENCE:0
+SUMMARY:Greece vs. Denmark
+UID:b6e16ba1-ac4a-4d16-9a1b-926a2bafc5d5
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nIceland vs. Hungary\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1005/Iceland-Hungary/
+DTEND:20261207T210000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261207T190000Z
+SEQUENCE:0
+SUMMARY:Iceland vs. Hungary
+UID:6af052bc-a666-448a-9fcb-de385bc867bb
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nSlovakia vs. Germany\nWomen’s EHF EURO 2026\nFinal Tourname
+ nt\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/2026120101
+ 01036/Slovakia-Germany/
+DTEND:20261208T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261208T170000Z
+SEQUENCE:0
+SUMMARY:Slovakia vs. Germany
+UID:18df7072-f995-4a22-b2ec-0be73077eb6a
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nAustria vs. Czechia\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1024/Austria-Czechia/
+DTEND:20261208T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261208T170000Z
+SEQUENCE:0
+SUMMARY:Austria vs. Czechia
+UID:c654f1f8-aab1-4eb3-9fc9-82c8ccb2df44
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nSwitzerland vs. Romania\nWomen’s EHF EURO 2026\nFinal Tourn
+ ament\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/2026120
+ 10101012/Switzerland-Romania/
+DTEND:20261208T183000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261208T163000Z
+SEQUENCE:0
+SUMMARY:Switzerland vs. Romania
+UID:dac363ec-074e-4f64-a542-e0df58c6a777
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nSerbia vs. Sweden\nWomen’s EHF EURO 2026\nFinal Tournament\
+ nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/2026120101010
+ 35/Serbia-Sweden/
+DTEND:20261208T213000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261208T193000Z
+SEQUENCE:0
+SUMMARY:Serbia vs. Sweden
+UID:5ecf0910-2389-4fae-a8f4-98ef29c2ef23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nCroatia vs. Netherlands\nWomen’s EHF EURO 2026\nFinal Tourn
+ ament\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/2026120
+ 10101023/Croatia-Netherlands/
+DTEND:20261208T213000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261208T193000Z
+SEQUENCE:0
+SUMMARY:Croatia vs. Netherlands
+UID:0961e474-5da1-48e8-b0ea-1cf46868982f
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nNorth Macedonia vs. Norway\nWomen’s EHF EURO 2026\nFinal To
+ urnament\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/2026
+ 12010101011/NorthMacedonia-Norway/
+DTEND:20261208T210000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261208T190000Z
+SEQUENCE:0
+SUMMARY:North Macedonia vs. Norway
+UID:eeebbeb3-685e-4770-aa82-ab755ba76bfb
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nFaroe Islands vs. Poland\nWomen’s EHF EURO 2026\nFinal Tour
+ nament\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/202612
+ 010101030/FaroeIslands-Poland/
+DTEND:20261209T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261209T170000Z
+SEQUENCE:0
+SUMMARY:Faroe Islands vs. Poland
+UID:01282109-86c5-4a2e-9811-798939c55f44
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nMT Melsungen vs. Aalborg Håndbold\nEHF Champions League Men\
+ nMain Round\nhttp://ehfcl.eurohandball.com/men/2026-27/matches/details/202
+ 711020103010/MTMelsungen-AalborgHåndbold/
+DTEND:20261209T194500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261209T174500Z
+SEQUENCE:0
+SUMMARY:MT Melsungen vs. Aalborg Håndbold
+UID:900b1677-a130-4cf0-aff2-fe1d2a693b2d
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nUkraine vs. France\nWomen’s EHF EURO 2026\nFinal Tournament
+ \nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/202612010101
+ 029/Ukraine-France/
+DTEND:20261209T213000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261209T193000Z
+SEQUENCE:0
+SUMMARY:Ukraine vs. France
+UID:789709da-c8eb-47c9-ad94-3ca1e6ebb369
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nBarça vs. SC Magdeburg\nEHF Champions League Men\nMain Round
+ \nhttp://ehfcl.eurohandball.com/men/2026-27/matches/details/20271102010303
+ 5/Barça-SCMagdeburg/
+DTEND:20261209T214500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261209T194500Z
+SEQUENCE:0
+SUMMARY:Barça vs. SC Magdeburg
+UID:752b8efb-d51a-47dc-ad49-b00ca757dbf0
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n1./A PR vs. 1./B PR\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1039/APR-BPR/
+DTEND:20261210T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261210T000000Z
+SEQUENCE:0
+SUMMARY:1./A PR vs. 1./B PR
+UID:84400c8f-dd53-48b8-91f0-81340ae0e9cb
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n2./A PR vs. 2./C PR\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1038/APR-CPR/
+DTEND:20261210T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261210T000000Z
+SEQUENCE:0
+SUMMARY:2./A PR vs. 2./C PR
+UID:118a31ba-6f8a-446d-829b-6f270ac23967
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n1./C PR vs. 2./B PR\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1037/CPR-BPR/
+DTEND:20261210T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261210T000000Z
+SEQUENCE:0
+SUMMARY:1./C PR vs. 2./B PR
+UID:c8c301d6-24f1-4317-b570-90169e12a6a1
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nOrlen Wisla Plock vs. Füchse Berlin\nEHF Champions League Me
+ n\nMain Round\nhttp://ehfcl.eurohandball.com/men/2026-27/matches/details/2
+ 02711020103011/OrlenWislaPlock-FüchseBerlin/
+DTEND:20261210T194500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261210T174500Z
+SEQUENCE:0
+SUMMARY:Orlen Wisla Plock vs. Füchse Berlin
+UID:5daa672b-d4a8-49a3-87c8-fda68dad4826
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nParis Saint-Germain vs. One Veszprém HC\nEHF Champions Leagu
+ e Men\nMain Round\nhttp://ehfcl.eurohandball.com/men/2026-27/matches/detai
+ ls/202711020103012/ParisSaintGermain-OneVeszprémHC/
+DTEND:20261210T214500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261210T194500Z
+SEQUENCE:0
+SUMMARY:Paris Saint-Germain vs. One Veszprém HC
+UID:7a849dad-53a0-4506-91c4-0c58a9528114
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nIndustria Kielce vs. Sporting Clube de Portugal\nEHF Champion
+ s League Men\nMain Round\nhttp://ehfcl.eurohandball.com/men/2026-27/matche
+ s/details/202711020103034/IndustriaKielce-SportingClubedePortugal/
+DTEND:20261210T214500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261210T194500Z
+SEQUENCE:0
+SUMMARY:Industria Kielce vs. Sporting Clube de Portugal
+UID:61acdebe-5ce9-4e07-acfc-c4f650c7238d
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nDinamo Bucuresti vs. GOG\nEHF Champions League Men\nMain Roun
+ d\nhttp://ehfcl.eurohandball.com/men/2026-27/matches/details/2027110201030
+ 36/DinamoBucuresti-GOG/
+DTEND:20261210T214500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261210T194500Z
+SEQUENCE:0
+SUMMARY:Dinamo Bucuresti vs. GOG
+UID:6f0e02f6-f931-4be2-8831-8a5c59a1357f
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n1./D PR vs. 1./E PR\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1051/DPR-EPR/
+DTEND:20261211T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261211T000000Z
+SEQUENCE:0
+SUMMARY:1./D PR vs. 1./E PR
+UID:a1b7ec15-88a3-42ed-a93e-be8b8f08ec6b
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n2./D PR vs. 2./F PR\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1050/DPR-FPR/
+DTEND:20261211T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261211T000000Z
+SEQUENCE:0
+SUMMARY:2./D PR vs. 2./F PR
+UID:1b2d6a36-8c56-47c1-97b5-8aba55b6abcb
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n1./F PR vs. 2./E PR\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1049/FPR-EPR/
+DTEND:20261211T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261211T000000Z
+SEQUENCE:0
+SUMMARY:1./F PR vs. 2./E PR
+UID:231aeedd-b294-4a01-9520-31761238defb
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n2./A PR vs. 2./B PR\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1042/APR-BPR/
+DTEND:20261212T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261212T000000Z
+SEQUENCE:0
+SUMMARY:2./A PR vs. 2./B PR
+UID:38a53671-d875-4422-b3b7-40d11d134c59
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n1./C PR vs. 1./B PR\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1040/CPR-BPR/
+DTEND:20261212T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261212T000000Z
+SEQUENCE:0
+SUMMARY:1./C PR vs. 1./B PR
+UID:6e83da8d-1f2e-48fc-8186-fa949db15ef5
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n1./A PR vs. 2./C PR\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1041/APR-CPR/
+DTEND:20261212T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261212T000000Z
+SEQUENCE:0
+SUMMARY:1./A PR vs. 2./C PR
+UID:f85135ea-b74c-4c4b-967b-6c095d1fac6a
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n1./D PR vs. 2./F PR\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1053/DPR-FPR/
+DTEND:20261213T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261213T000000Z
+SEQUENCE:0
+SUMMARY:1./D PR vs. 2./F PR
+UID:4f7783c9-ce1c-4091-a73e-53a56437ea17
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n1./F PR vs. 1./E PR\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1052/FPR-EPR/
+DTEND:20261213T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261213T000000Z
+SEQUENCE:0
+SUMMARY:1./F PR vs. 1./E PR
+UID:a983db1e-24e0-478e-ae5b-c8b9673ce71a
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n2./D PR vs. 2./E PR\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1054/DPR-EPR/
+DTEND:20261213T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261213T000000Z
+SEQUENCE:0
+SUMMARY:2./D PR vs. 2./E PR
+UID:a4b4016f-511e-44d2-87c8-9ca26c5ec47d
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n2./A PR vs. 1./C PR\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1044/APR-CPR/
+DTEND:20261214T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261214T000000Z
+SEQUENCE:0
+SUMMARY:2./A PR vs. 1./C PR
+UID:5cf620e2-c747-44a3-a167-d61f600a6705
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n1./A PR vs. 2./B PR\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1043/APR-BPR/
+DTEND:20261214T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261214T000000Z
+SEQUENCE:0
+SUMMARY:1./A PR vs. 2./B PR
+UID:a9b19826-f471-431c-bcd4-62ee5af1696c
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n1./B PR vs. 2./C PR\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1045/BPR-CPR/
+DTEND:20261214T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261214T000000Z
+SEQUENCE:0
+SUMMARY:1./B PR vs. 2./C PR
+UID:0b174f00-19bc-4a7d-a98c-5daf139585ca
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n1./D PR vs. 2./E PR\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1055/DPR-EPR/
+DTEND:20261215T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261215T000000Z
+SEQUENCE:0
+SUMMARY:1./D PR vs. 2./E PR
+UID:921ba315-2792-4511-a17b-05199b73ed76
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n2./A PR vs. 1./B PR\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1047/APR-BPR/
+DTEND:20261215T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261215T000000Z
+SEQUENCE:0
+SUMMARY:2./A PR vs. 1./B PR
+UID:2c980448-9223-44a5-a71c-0a21d1fd43ce
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n1./E PR vs. 2./F PR\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1057/EPR-FPR/
+DTEND:20261215T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261215T000000Z
+SEQUENCE:0
+SUMMARY:1./E PR vs. 2./F PR
+UID:77449f84-ec15-4923-8d9c-ce2b2d0a9192
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n1./A PR vs. 1./C PR\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1046/APR-CPR/
+DTEND:20261215T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261215T000000Z
+SEQUENCE:0
+SUMMARY:1./A PR vs. 1./C PR
+UID:7d9ef9a0-e320-416a-a65c-f35a22b5c1f8
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n2./D PR vs. 1./F PR\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1056/DPR-FPR/
+DTEND:20261215T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261215T000000Z
+SEQUENCE:0
+SUMMARY:2./D PR vs. 1./F PR
+UID:74a0db92-d6e6-4a6b-bade-44cbb25b7346
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n2./B PR vs. 2./C PR\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1048/BPR-CPR/
+DTEND:20261215T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261215T000000Z
+SEQUENCE:0
+SUMMARY:2./B PR vs. 2./C PR
+UID:95bf58c1-f392-4818-962b-7aba97cbc2a5
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n2./D PR vs. 1./E PR\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1059/DPR-EPR/
+DTEND:20261216T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261216T000000Z
+SEQUENCE:0
+SUMMARY:2./D PR vs. 1./E PR
+UID:fddd5f7b-2580-430f-aef9-1b20632bab14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n2./E PR vs. 2./F PR\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1060/EPR-FPR/
+DTEND:20261216T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261216T000000Z
+SEQUENCE:0
+SUMMARY:2./E PR vs. 2./F PR
+UID:5b3017f9-e6cb-4807-9de0-fd0b7b4dc40d
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n1./D PR vs. 1./F PR\nWomen’s EHF EURO 2026\nFinal Tournamen
+ t\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/20261201010
+ 1058/DPR-FPR/
+DTEND:20261216T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261216T000000Z
+SEQUENCE:0
+SUMMARY:1./D PR vs. 1./F PR
+UID:36d934b6-4ad6-4820-b2b7-97c118e63edf
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nMR 1. I vs. MR 2. II\nWomen’s EHF EURO 2026\nFinal Tourname
+ nt\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/2026120101
+ 01061/MR1I-MR2II/
+DTEND:20261218T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261218T000000Z
+SEQUENCE:0
+SUMMARY:MR 1. I vs. MR 2. II
+UID:d8269704-d295-436b-8bfa-db1d39c3481e
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nMR 2. I vs. MR 1. II\nWomen’s EHF EURO 2026\nFinal Tourname
+ nt\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/2026120101
+ 01062/MR2I-MR1II/
+DTEND:20261218T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261218T000000Z
+SEQUENCE:0
+SUMMARY:MR 2. I vs. MR 1. II
+UID:3f41b7da-0fa1-4e2a-8698-d8a65c565027
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nMR 3. I vs. MR 3. II\nWomen’s EHF EURO 2026\nFinal Tourname
+ nt\nhttps://ehfeuro.eurohandball.com/women/2026/matches/details/2026120101
+ 01063/MR3I-MR3II/
+DTEND:20261218T160000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261218T140000Z
+SEQUENCE:0
+SUMMARY:MR 3. I vs. MR 3. II
+UID:2e464fe0-159b-49a3-8f34-a1843774bb7c
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nL.M61 vs. L.M62\nWomen’s EHF EURO 2026\nFinal Tournament\nh
+ ttps://ehfeuro.eurohandball.com/women/2026/matches/details/202612010101064
+ /LM61-LM62/
+DTEND:20261220T161500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261220T141500Z
+SEQUENCE:0
+SUMMARY:L.M61 vs. L.M62
+UID:f8b81519-1bd0-44fe-9180-420e9677dcae
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nW.M61 vs. W.M62\nWomen’s EHF EURO 2026\nFinal Tournament\nh
+ ttps://ehfeuro.eurohandball.com/women/2026/matches/details/202612010101065
+ /WM61-WM62/
+DTEND:20261220T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20261220T170000Z
+SEQUENCE:0
+SUMMARY:W.M61 vs. W.M62
+UID:38c06391-c132-4cd0-83f3-71726f7d3cba
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nHC DAC Dunajská Streda vs. Haukar\nEHF European Cup Women\nL
+ ast 16\nhttp://www.eurohandball.com/en/matches/202712020704005/HCDACDunajs
+ káStreda-Haukar/
+DTEND:20270109T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270109T000000Z
+SEQUENCE:0
+SUMMARY:HC DAC Dunajská Streda vs. Haukar
+UID:8532757a-d649-49b0-8aa6-ec09bbc6c53e
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nViborg HK vs. HC Lokomotiva Zagreb\nEHF European League Women
+ \nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020904022/Vibo
+ rgHK-HCLokomotivaZagreb/
+DTEND:20270109T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270109T150000Z
+SEQUENCE:0
+SUMMARY:Viborg HK vs. HC Lokomotiva Zagreb
+UID:bc024828-1207-44a9-8a45-7c991fae7099
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nCSM Bucuresti vs. FTC-Toyota Kovács\nEHF Champions League Wo
+ men\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020101034/C
+ SMBucuresti-FTCToyotaKovács/
+DTEND:20270109T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270109T150000Z
+SEQUENCE:0
+SUMMARY:CSM Bucuresti vs. FTC-Toyota Kovács
+UID:d7a8b1fb-9a02-428d-95cc-82df18d67b20
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nStorhamar Håndball Elite vs. Gloria Bistrita\nEHF Champions 
+ League Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/20271202
+ 0101108/StorhamarHåndballElite-GloriaBistrita/
+DTEND:20270109T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270109T170000Z
+SEQUENCE:0
+SUMMARY:Storhamar Håndball Elite vs. Gloria Bistrita
+UID:36c95665-4a5a-4c71-b6ee-bc8e4fdfc857
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nGyöri Audi ETO KC vs. Odense Håndbold\nEHF Champions League
+  Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/20271202010109
+ 0/GyöriAudiETOKC-OdenseHåndbold/
+DTEND:20270109T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270109T170000Z
+SEQUENCE:0
+SUMMARY:Györi Audi ETO KC vs. Odense Håndbold
+UID:bb347aa9-342e-4c2c-b6fa-565c025b4d0a
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nHK Slovan Duslo Sala vs. MSK IUVENTA Michalovce\nEHF European
+  Cup Women\nLast 16\nhttp://www.eurohandball.com/en/matches/20271202070400
+ 3/HKSlovanDusloSala-MSKIUVENTAMichalovce/
+DTEND:20270109T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270109T170000Z
+SEQUENCE:0
+SUMMARY:HK Slovan Duslo Sala vs. MSK IUVENTA Michalovce
+UID:f357d2bc-37a4-4756-af50-eb047b1262fa
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nZRK Mlinotest Ajdovscina vs. Madeira Andebol SAD\nEHF Europea
+ n Cup Women\nLast 16\nhttp://www.eurohandball.com/en/matches/2027120207040
+ 13/ZRKMlinotestAjdovscina-MadeiraAndebolSAD/
+DTEND:20270109T200000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270109T180000Z
+SEQUENCE:0
+SUMMARY:ZRK Mlinotest Ajdovscina vs. Madeira Andebol SAD
+UID:90108e85-141a-4bba-8a9d-e58eb779af22
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nZwartwoud Kwiek vs. Handball Erice SSD ARL\nEHF European Cup 
+ Women\nLast 16\nhttp://www.eurohandball.com/en/matches/202712020704007/Zwa
+ rtwoudKwiek-HandballEriceSSDARL/
+DTEND:20270109T203000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270109T183000Z
+SEQUENCE:0
+SUMMARY:Zwartwoud Kwiek vs. Handball Erice SSD ARL
+UID:fb3e9f37-b8b3-4f1a-8d16-c6fa1331ebf1
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nBrest Bretagne Handball vs. Team Esbjerg\nEHF Champions Leagu
+ e Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/2027120201010
+ 33/BrestBretagneHandball-TeamEsbjerg/
+DTEND:20270109T210000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270109T190000Z
+SEQUENCE:0
+SUMMARY:Brest Bretagne Handball vs. Team Esbjerg
+UID:d7d8c9e7-4def-44c1-a017-fd2e8fa1435e
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nDVSC Skyline vs. Tertnes Bergen\nEHF European League Women\nG
+ roup Phase\nhttp://www.eurohandball.com/en/matches/202712020904013/DVSCSky
+ line-TertnesBergen/
+DTEND:20270109T210000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270109T190000Z
+SEQUENCE:0
+SUMMARY:DVSC Skyline vs. Tertnes Bergen
+UID:38348fad-b1da-4d04-b454-40d5fa2d880c
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nCosta del Sol Málaga vs. CSM Corona Brasov\nEHF European Lea
+ gue Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/20271202090
+ 4026/CostadelSolMálaga-CSMCoronaBrasov/
+DTEND:20270109T210000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270109T190000Z
+SEQUENCE:0
+SUMMARY:Costa del Sol Málaga vs. CSM Corona Brasov
+UID:eb3c4c7b-0d49-45ba-a0d0-b3c7cf7f4ddf
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nRK Krim OTP Group Mercator vs. BV Borussia Dortmund\nEHF Cham
+ pions League Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/20
+ 2712020101039/RKKrimOTPGroupMercator-BVBorussiaDortmund/
+DTEND:20270110T150000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270110T130000Z
+SEQUENCE:0
+SUMMARY:RK Krim OTP Group Mercator vs. BV Borussia Dortmund
+UID:505826cf-faa2-41e8-b4f2-bbb12b395e3e
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nJDA Bourgogne Dijon vs. MOL Esztergom\nEHF European League Wo
+ men\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020904025/J
+ DABourgogneDijon-MOLEsztergom/
+DTEND:20270110T150000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270110T130000Z
+SEQUENCE:0
+SUMMARY:JDA Bourgogne Dijon vs. MOL Esztergom
+UID:41f5582c-f7ca-48ac-b563-ce0063ecb6ad
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nNykøbing Falster Håndbold vs. HC Podravka\nEHF Champions Le
+ ague Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/2027120201
+ 01091/NykøbingFalsterHåndbold-HCPodravka/
+DTEND:20270110T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270110T150000Z
+SEQUENCE:0
+SUMMARY:Nykøbing Falster Håndbold vs. HC Podravka
+UID:e6f0ea3f-26c2-4195-976c-bc129b7e4aa5
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nHSG Blomberg-Lippe vs. Metz Handball\nEHF Champions League Wo
+ men\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020101105/H
+ SGBlombergLippe-MetzHandball/
+DTEND:20270110T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270110T150000Z
+SEQUENCE:0
+SUMMARY:HSG Blomberg-Lippe vs. Metz Handball
+UID:c13ffd5d-b1c9-412a-b3b5-88cda2c6d580
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nIK Sävehof vs. SCM Ramnicu Valcea\nEHF European League Women
+ \nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020904038/IKS
+ ävehof-SCMRamnicuValcea/
+DTEND:20270110T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270110T150000Z
+SEQUENCE:0
+SUMMARY:IK Sävehof vs. SCM Ramnicu Valcea
+UID:e1bcb93d-3620-4745-a53a-e1cdb9f29652
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nH.C. Dunarea Braila vs. Larvik\nEHF European League Women\nGr
+ oup Phase\nhttp://www.eurohandball.com/en/matches/202712020904002/HCDunare
+ aBraila-Larvik/
+DTEND:20270110T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270110T150000Z
+SEQUENCE:0
+SUMMARY:H.C. Dunarea Braila vs. Larvik
+UID:488b6887-61a6-46bd-87d6-1f522ef03da0
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nYALIKAVAKSPOR vs. ZORK Bor\nEHF European Cup Women\nLast 16\n
+ http://www.eurohandball.com/en/matches/202712020704015/YALIKAVAKSPOR-ZORKB
+ or/
+DTEND:20270110T160000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270110T140000Z
+SEQUENCE:0
+SUMMARY:YALIKAVAKSPOR vs. ZORK Bor
+UID:d37679c0-720c-41e5-84a7-73ce5f4e0330
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nSola Håndballklubb vs. OTP Group Buducnost\nEHF Champions Le
+ ague Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/2027120201
+ 01040/SolaHåndballklubb-OTPGroupBuducnost/
+DTEND:20270110T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270110T170000Z
+SEQUENCE:0
+SUMMARY:Sola Håndballklubb vs. OTP Group Buducnost
+UID:c7948421-9705-41db-be3f-e955b075ab12
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nSuper Amara Bera Bera vs. Ikast Håndbold\nEHF European Leagu
+ e Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/2027120209040
+ 09/SuperAmaraBeraBera-IkastHåndbold/
+DTEND:20270110T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270110T170000Z
+SEQUENCE:0
+SUMMARY:Super Amara Bera Bera vs. Ikast Håndbold
+UID:758a4ebb-3af9-4131-ade0-a9270d6869b7
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nThüringer HC vs. Sport Lisboa e Benfica\nEHF European League
+  Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/20271202090403
+ 7/ThüringerHC-SportLisboaeBenfica/
+DTEND:20270110T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270110T170000Z
+SEQUENCE:0
+SUMMARY:Thüringer HC vs. Sport Lisboa e Benfica
+UID:9c52d6a2-95bc-4c4f-8762-a74a114c87a5
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nRK Ruma vs. O.F.N. Ionias\nEHF European Cup Women\nLast 16\nh
+ ttp://www.eurohandball.com/en/matches/202712020704011/RKRuma-OFNIonias/
+DTEND:20270110T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270110T170000Z
+SEQUENCE:0
+SUMMARY:RK Ruma vs. O.F.N. Ionias
+UID:c16a017e-e93e-487a-8225-0cf319c80da7
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nWHC Cair Skopje vs. HC Galychanka\nEHF European Cup Women\nLa
+ st 16\nhttp://www.eurohandball.com/en/matches/202712020704009/WHCCairSkopj
+ e-HCGalychanka/
+DTEND:20270113T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270113T170000Z
+SEQUENCE:0
+SUMMARY:WHC Cair Skopje vs. HC Galychanka
+UID:4df88f1e-c9ca-48a5-9905-cd18978ea95b
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nHC Galychanka vs. WHC Cair Skopje\nEHF European Cup Women\nLa
+ st 16\nhttp://www.eurohandball.com/en/matches/202712020704010/HCGalychanka
+ -WHCCairSkopje/
+DTEND:20270114T180000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270114T160000Z
+SEQUENCE:0
+SUMMARY:HC Galychanka vs. WHC Cair Skopje
+UID:0df0da1b-7c87-4833-a07e-dc52737a9bc9
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nLK Zug Handball vs. Maccabi Haarazim Ramat Gan\nEHF European 
+ Cup Women\nLast 16\nhttp://www.eurohandball.com/en/matches/202712020704001
+ /LKZugHandball-MaccabiHaarazimRamatGan/
+DTEND:20270115T200000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270115T180000Z
+SEQUENCE:0
+SUMMARY:LK Zug Handball vs. Maccabi Haarazim Ramat Gan
+UID:13c97a5c-7499-43ce-abbc-c21e363ae8d3
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nHaukar vs. HC DAC Dunajská Streda\nEHF European Cup Women\nL
+ ast 16\nhttp://www.eurohandball.com/en/matches/202712020704006/Haukar-HCDA
+ CDunajskáStreda/
+DTEND:20270116T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270116T000000Z
+SEQUENCE:0
+SUMMARY:Haukar vs. HC DAC Dunajská Streda
+UID:14e90128-abcb-4138-939a-2b69986fefad
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nO.F.N. Ionias vs. RK Ruma\nEHF European Cup Women\nLast 16\nh
+ ttp://www.eurohandball.com/en/matches/202712020704012/OFNIonias-RKRuma/
+DTEND:20270116T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270116T000000Z
+SEQUENCE:0
+SUMMARY:O.F.N. Ionias vs. RK Ruma
+UID:b215a9b5-f747-41c5-91f4-c5fb624d40e5
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nZORK Bor vs. YALIKAVAKSPOR\nEHF European Cup Women\nLast 16\n
+ http://www.eurohandball.com/en/matches/202712020704016/ZORKBor-YALIKAVAKSP
+ OR/
+DTEND:20270116T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270116T000000Z
+SEQUENCE:0
+SUMMARY:ZORK Bor vs. YALIKAVAKSPOR
+UID:6c159cdc-9f86-4142-a152-6fab27b30c41
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nBV Borussia Dortmund vs. Sola Håndballklubb\nEHF Champions L
+ eague Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020
+ 101036/BVBorussiaDortmund-SolaHåndballklubb/
+DTEND:20270116T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270116T150000Z
+SEQUENCE:0
+SUMMARY:BV Borussia Dortmund vs. Sola Håndballklubb
+UID:9478d052-f7ee-4402-badb-c556828b44cb
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nTeam Esbjerg vs. CSM Bucuresti\nEHF Champions League Women\nG
+ roup Phase\nhttp://www.eurohandball.com/en/matches/202712020101037/TeamEsb
+ jerg-CSMBucuresti/
+DTEND:20270116T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270116T150000Z
+SEQUENCE:0
+SUMMARY:Team Esbjerg vs. CSM Bucuresti
+UID:5a363515-8bfe-4bf3-a7f0-bdfcea6fcfc2
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nFTC-Toyota Kovács vs. Brest Bretagne Handball\nEHF Champions
+  League Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/2027120
+ 20101038/FTCToyotaKovács-BrestBretagneHandball/
+DTEND:20270116T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270116T150000Z
+SEQUENCE:0
+SUMMARY:FTC-Toyota Kovács vs. Brest Bretagne Handball
+UID:c3f1df56-9d1e-49c9-85a0-a6ea812d1619
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nOTP Group Buducnost vs. RK Krim OTP Group Mercator\nEHF Champ
+ ions League Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202
+ 712020101035/OTPGroupBuducnost-RKKrimOTPGroupMercator/
+DTEND:20270116T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270116T170000Z
+SEQUENCE:0
+SUMMARY:OTP Group Buducnost vs. RK Krim OTP Group Mercator
+UID:9ffebc52-de8d-46d9-b6ad-b486e565f5c0
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nHC Lokomotiva Zagreb vs. DVSC Skyline\nEHF European League Wo
+ men\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020904017/H
+ CLokomotivaZagreb-DVSCSkyline/
+DTEND:20270116T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270116T170000Z
+SEQUENCE:0
+SUMMARY:HC Lokomotiva Zagreb vs. DVSC Skyline
+UID:22a86c36-6a72-48b3-a8dc-3d624d4c26ae
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nHandball Erice SSD ARL vs. Zwartwoud Kwiek\nEHF European Cup 
+ Women\nLast 16\nhttp://www.eurohandball.com/en/matches/202712020704008/Han
+ dballEriceSSDARL-ZwartwoudKwiek/
+DTEND:20270116T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270116T170000Z
+SEQUENCE:0
+SUMMARY:Handball Erice SSD ARL vs. Zwartwoud Kwiek
+UID:bc40f86f-3d64-4a18-a916-44c443137a89
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nMadeira Andebol SAD vs. ZRK Mlinotest Ajdovscina\nEHF Europea
+ n Cup Women\nLast 16\nhttp://www.eurohandball.com/en/matches/2027120207040
+ 14/MadeiraAndebolSAD-ZRKMlinotestAjdovscina/
+DTEND:20270116T200000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270116T180000Z
+SEQUENCE:0
+SUMMARY:Madeira Andebol SAD vs. ZRK Mlinotest Ajdovscina
+UID:199e45df-093c-4c0d-a302-a973661147a0
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nCSM Corona Brasov vs. JDA Bourgogne Dijon\nEHF European Leagu
+ e Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/2027120209040
+ 27/CSMCoronaBrasov-JDABourgogneDijon/
+DTEND:20270116T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270116T170000Z
+SEQUENCE:0
+SUMMARY:CSM Corona Brasov vs. JDA Bourgogne Dijon
+UID:c62349db-5bb1-4c26-b71a-e8029a998924
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nMetz Handball vs. Györi Audi ETO KC\nEHF Champions League Wo
+ men\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020101093/M
+ etzHandball-GyöriAudiETOKC/
+DTEND:20270116T210000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270116T190000Z
+SEQUENCE:0
+SUMMARY:Metz Handball vs. Györi Audi ETO KC
+UID:f86c391c-b058-48fb-9f7e-0e13940f4fac
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nTertnes Bergen vs. Viborg HK\nEHF European League Women\nGrou
+ p Phase\nhttp://www.eurohandball.com/en/matches/202712020904020/TertnesBer
+ gen-ViborgHK/
+DTEND:20270116T210000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270116T190000Z
+SEQUENCE:0
+SUMMARY:Tertnes Bergen vs. Viborg HK
+UID:3b326877-7858-42d9-a6d3-a49803e89ddf
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nMaccabi Haarazim Ramat Gan vs. LK Zug Handball\nEHF European 
+ Cup Women\nLast 16\nhttp://www.eurohandball.com/en/matches/202712020704002
+ /MaccabiHaarazimRamatGan-LKZugHandball/
+DTEND:20270117T130000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270117T110000Z
+SEQUENCE:0
+SUMMARY:Maccabi Haarazim Ramat Gan vs. LK Zug Handball
+UID:a193103c-25d6-4524-82a9-c1ebf035b836
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nHC Podravka vs. Storhamar Håndball Elite\nEHF Champions Leag
+ ue Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020101
+ 095/HCPodravka-StorhamarHåndballElite/
+DTEND:20270117T150000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270117T130000Z
+SEQUENCE:0
+SUMMARY:HC Podravka vs. Storhamar Håndball Elite
+UID:677f4298-2e3f-4ac7-bdd7-e7884aa0b481
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nIkast Håndbold vs. H.C. Dunarea Braila\nEHF European League 
+ Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020904007
+ /IkastHåndbold-HCDunareaBraila/
+DTEND:20270117T150000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270117T130000Z
+SEQUENCE:0
+SUMMARY:Ikast Håndbold vs. H.C. Dunarea Braila
+UID:bf2efdf7-681c-4c51-aad4-2881e70bf78f
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nSport Lisboa e Benfica vs. IK Sävehof\nEHF European League W
+ omen\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020904040/
+ SportLisboaeBenfica-IKSävehof/
+DTEND:20270117T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270117T150000Z
+SEQUENCE:0
+SUMMARY:Sport Lisboa e Benfica vs. IK Sävehof
+UID:c876808b-7dcd-4d5c-9841-9984bdf0e391
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nLarvik vs. Super Amara Bera Bera\nEHF European League Women\n
+ Group Phase\nhttp://www.eurohandball.com/en/matches/202712020904006/Larvik
+ -SuperAmaraBeraBera/
+DTEND:20270117T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270117T150000Z
+SEQUENCE:0
+SUMMARY:Larvik vs. Super Amara Bera Bera
+UID:752a84eb-ca47-4481-8dfd-ee73d9b26a5d
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nMOL Esztergom vs. Costa del Sol Málaga\nEHF European League 
+ Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020904028
+ /MOLEsztergom-CostadelSolMálaga/
+DTEND:20270117T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270117T150000Z
+SEQUENCE:0
+SUMMARY:MOL Esztergom vs. Costa del Sol Málaga
+UID:6b3713b2-883b-4ba2-b1a6-c2ac3ebf1b88
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nGloria Bistrita vs. Nykøbing Falster Håndbold\nEHF Champion
+ s League Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712
+ 020101104/GloriaBistrita-NykøbingFalsterHåndbold/
+DTEND:20270117T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270117T150000Z
+SEQUENCE:0
+SUMMARY:Gloria Bistrita vs. Nykøbing Falster Håndbold
+UID:859c3c89-77a8-48d8-a7b8-754d5f3134b4
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nMSK IUVENTA Michalovce vs. HK Slovan Duslo Sala\nEHF European
+  Cup Women\nLast 16\nhttp://www.eurohandball.com/en/matches/20271202070400
+ 4/MSKIUVENTAMichalovce-HKSlovanDusloSala/
+DTEND:20270117T183000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270117T163000Z
+SEQUENCE:0
+SUMMARY:MSK IUVENTA Michalovce vs. HK Slovan Duslo Sala
+UID:02a7ae32-f249-4b77-bbe5-5a02ce2712a8
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nOdense Håndbold vs. HSG Blomberg-Lippe\nEHF Champions League
+  Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/20271202010110
+ 3/OdenseHåndbold-HSGBlombergLippe/
+DTEND:20270117T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270117T170000Z
+SEQUENCE:0
+SUMMARY:Odense Håndbold vs. HSG Blomberg-Lippe
+UID:07e56e63-b445-42b5-a59f-9fb368d5fb36
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nSCM Ramnicu Valcea vs. Thüringer HC\nEHF European League Wom
+ en\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020904039/SC
+ MRamnicuValcea-ThüringerHC/
+DTEND:20270117T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270117T170000Z
+SEQUENCE:0
+SUMMARY:SCM Ramnicu Valcea vs. Thüringer HC
+UID:0af9021d-1e94-48ef-a814-c8c58ab49c9d
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nStorhamar Håndball Elite vs. Odense Håndbold\nEHF Champions
+  League Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/2027120
+ 20101099/StorhamarHåndballElite-OdenseHåndbold/
+DTEND:20270123T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270123T150000Z
+SEQUENCE:0
+SUMMARY:Storhamar Håndball Elite vs. Odense Håndbold
+UID:865def24-5cc8-4573-824d-b6d10642edc4
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nIK Sävehof vs. Thüringer HC\nEHF European League Women\nGro
+ up Phase\nhttp://www.eurohandball.com/en/matches/202712020904041/IKSäveho
+ f-ThüringerHC/
+DTEND:20270123T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270123T150000Z
+SEQUENCE:0
+SUMMARY:IK Sävehof vs. Thüringer HC
+UID:20c55025-1649-40c0-90a9-e2f986e02b8b
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nGloria Bistrita vs. Györi Audi ETO KC\nEHF Champions League 
+ Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020101082
+ /GloriaBistrita-GyöriAudiETOKC/
+DTEND:20270123T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270123T150000Z
+SEQUENCE:0
+SUMMARY:Gloria Bistrita vs. Györi Audi ETO KC
+UID:9455af2f-515a-4824-ae51-463a9c918d89
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nHC Podravka vs. HSG Blomberg-Lippe\nEHF Champions League Wome
+ n\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020101083/HCP
+ odravka-HSGBlombergLippe/
+DTEND:20270123T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270123T170000Z
+SEQUENCE:0
+SUMMARY:HC Podravka vs. HSG Blomberg-Lippe
+UID:8b37eebd-dad5-43c8-aaa9-5e8ee780a78d
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nLarvik vs. Ikast Håndbold\nEHF European League Women\nGroup 
+ Phase\nhttp://www.eurohandball.com/en/matches/202712020904003/Larvik-Ikast
+ Håndbold/
+DTEND:20270123T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270123T170000Z
+SEQUENCE:0
+SUMMARY:Larvik vs. Ikast Håndbold
+UID:ac97abfc-b750-44e0-a00e-fba527e42379
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nCSM Corona Brasov vs. MOL Esztergom\nEHF European League Wome
+ n\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020904030/CSM
+ CoronaBrasov-MOLEsztergom/
+DTEND:20270123T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270123T170000Z
+SEQUENCE:0
+SUMMARY:CSM Corona Brasov vs. MOL Esztergom
+UID:bf5285f1-d9e6-49a5-bf04-69533f08d43d
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nHC Lokomotiva Zagreb vs. Tertnes Bergen\nEHF European League 
+ Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020904024
+ /HCLokomotivaZagreb-TertnesBergen/
+DTEND:20270123T210000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270123T190000Z
+SEQUENCE:0
+SUMMARY:HC Lokomotiva Zagreb vs. Tertnes Bergen
+UID:949403a6-f159-4140-b762-d0f0c2a9c938
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nCosta del Sol Málaga vs. JDA Bourgogne Dijon\nEHF European L
+ eague Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020
+ 904029/CostadelSolMálaga-JDABourgogneDijon/
+DTEND:20270123T210000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270123T190000Z
+SEQUENCE:0
+SUMMARY:Costa del Sol Málaga vs. JDA Bourgogne Dijon
+UID:99c1b549-5ddd-41aa-bdbb-f402adf81531
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nRK Krim OTP Group Mercator vs. Brest Bretagne Handball\nEHF C
+ hampions League Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches
+ /202712020101044/RKKrimOTPGroupMercator-BrestBretagneHandball/
+DTEND:20270124T150000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270124T130000Z
+SEQUENCE:0
+SUMMARY:RK Krim OTP Group Mercator vs. Brest Bretagne Handball
+UID:6f4abd10-ffff-41aa-a763-c39794e0fd75
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nSola Håndballklubb vs. CSM Bucuresti\nEHF Champions League W
+ omen\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020101042/
+ SolaHåndballklubb-CSMBucuresti/
+DTEND:20270124T150000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270124T130000Z
+SEQUENCE:0
+SUMMARY:Sola Håndballklubb vs. CSM Bucuresti
+UID:05b21f87-3b74-4838-a5ba-4d7e67459970
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nViborg HK vs. DVSC Skyline\nEHF European League Women\nGroup 
+ Phase\nhttp://www.eurohandball.com/en/matches/202712020904015/ViborgHK-DVS
+ CSkyline/
+DTEND:20270124T150000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270124T130000Z
+SEQUENCE:0
+SUMMARY:Viborg HK vs. DVSC Skyline
+UID:9e07e656-82d2-4ffa-88fd-71c960fd4d48
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nBV Borussia Dortmund vs. FTC-Toyota Kovács\nEHF Champions Le
+ ague Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/2027120201
+ 01043/BVBorussiaDortmund-FTCToyotaKovács/
+DTEND:20270124T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270124T150000Z
+SEQUENCE:0
+SUMMARY:BV Borussia Dortmund vs. FTC-Toyota Kovács
+UID:03464d00-bb88-47ef-b5d8-bd4a81efd92a
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nOTP Group Buducnost vs. Team Esbjerg\nEHF Champions League Wo
+ men\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020101041/O
+ TPGroupBuducnost-TeamEsbjerg/
+DTEND:20270124T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270124T150000Z
+SEQUENCE:0
+SUMMARY:OTP Group Buducnost vs. Team Esbjerg
+UID:4e9c6d87-2cf3-4753-a4c6-f5d690f69555
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nSCM Ramnicu Valcea vs. Sport Lisboa e Benfica\nEHF European L
+ eague Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020
+ 904042/SCMRamnicuValcea-SportLisboaeBenfica/
+DTEND:20270124T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270124T150000Z
+SEQUENCE:0
+SUMMARY:SCM Ramnicu Valcea vs. Sport Lisboa e Benfica
+UID:dc09ae43-e197-4996-b08f-263ac7ffe3ab
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nNykøbing Falster Håndbold vs. Metz Handball\nEHF Champions 
+ League Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/20271202
+ 0101097/NykøbingFalsterHåndbold-MetzHandball/
+DTEND:20270124T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270124T170000Z
+SEQUENCE:0
+SUMMARY:Nykøbing Falster Håndbold vs. Metz Handball
+UID:c51fdc04-71f2-488b-bd5e-2a1123327946
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nH.C. Dunarea Braila vs. Super Amara Bera Bera\nEHF European L
+ eague Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020
+ 904012/HCDunareaBraila-SuperAmaraBeraBera/
+DTEND:20270124T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270124T170000Z
+SEQUENCE:0
+SUMMARY:H.C. Dunarea Braila vs. Super Amara Bera Bera
+UID:6aafa46d-7d9e-48d7-bbd6-4dc4ab21d31c
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nFTC-Toyota Kovács vs. Sola Håndballklubb\nEHF Champions Lea
+ gue Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/20271202010
+ 1047/FTCToyotaKovács-SolaHåndballklubb/
+DTEND:20270206T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270206T150000Z
+SEQUENCE:0
+SUMMARY:FTC-Toyota Kovács vs. Sola Håndballklubb
+UID:d72dab90-37e6-46c6-8b6f-48b8c9fe7a8b
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nOdense Håndbold vs. Gloria Bistrita\nEHF Champions League Wo
+ men\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020101094/O
+ denseHåndbold-GloriaBistrita/
+DTEND:20270206T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270206T150000Z
+SEQUENCE:0
+SUMMARY:Odense Håndbold vs. Gloria Bistrita
+UID:a3d30884-b816-4fec-9aa7-647f74b38fa9
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nJDA Bourgogne Dijon vs. Costa del Sol Málaga\nEHF European L
+ eague Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020
+ 904031/JDABourgogneDijon-CostadelSolMálaga/
+DTEND:20270206T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270206T150000Z
+SEQUENCE:0
+SUMMARY:JDA Bourgogne Dijon vs. Costa del Sol Málaga
+UID:d4a43e17-efb1-4600-a72c-d6b95be47b8b
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nSport Lisboa e Benfica vs. SCM Ramnicu Valcea\nEHF European L
+ eague Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020
+ 904044/SportLisboaeBenfica-SCMRamnicuValcea/
+DTEND:20270206T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270206T170000Z
+SEQUENCE:0
+SUMMARY:Sport Lisboa e Benfica vs. SCM Ramnicu Valcea
+UID:c2372ee7-226b-4a69-b1b2-3ddf636cdbb1
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nHSG Blomberg-Lippe vs. Nykøbing Falster Håndbold\nEHF Champ
+ ions League Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202
+ 712020101096/HSGBlombergLippe-NykøbingFalsterHåndbold/
+DTEND:20270206T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270206T170000Z
+SEQUENCE:0
+SUMMARY:HSG Blomberg-Lippe vs. Nykøbing Falster Håndbold
+UID:b8eb3e8a-0313-4059-9fc8-6df58f58b480
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nBrest Bretagne Handball vs. OTP Group Buducnost\nEHF Champion
+ s League Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712
+ 020101048/BrestBretagneHandball-OTPGroupBuducnost/
+DTEND:20270206T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270206T170000Z
+SEQUENCE:0
+SUMMARY:Brest Bretagne Handball vs. OTP Group Buducnost
+UID:20df6f9f-50f3-493a-b9c5-8f8b4465933d
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nGyöri Audi ETO KC vs. Storhamar Håndball Elite\nEHF Champio
+ ns League Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/20271
+ 2020101102/GyöriAudiETOKC-StorhamarHåndballElite/
+DTEND:20270206T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270206T170000Z
+SEQUENCE:0
+SUMMARY:Györi Audi ETO KC vs. Storhamar Håndball Elite
+UID:9a5c98e0-7694-4b72-a72b-b4e948b7ceff
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nMetz Handball vs. HC Podravka\nEHF Champions League Women\nGr
+ oup Phase\nhttp://www.eurohandball.com/en/matches/202712020101101/MetzHand
+ ball-HCPodravka/
+DTEND:20270206T210000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270206T190000Z
+SEQUENCE:0
+SUMMARY:Metz Handball vs. HC Podravka
+UID:e823c49c-9713-4de7-b0fc-9c1a55ecd796
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nSuper Amara Bera Bera vs. H.C. Dunarea Braila\nEHF European L
+ eague Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020
+ 904004/SuperAmaraBeraBera-HCDunareaBraila/
+DTEND:20270206T210000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270206T190000Z
+SEQUENCE:0
+SUMMARY:Super Amara Bera Bera vs. H.C. Dunarea Braila
+UID:7190249c-38c1-4ef6-9a44-b914ab09dd6f
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nTeam Esbjerg vs. RK Krim OTP Group Mercator\nEHF Champions Le
+ ague Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/2027120201
+ 01045/TeamEsbjerg-RKKrimOTPGroupMercator/
+DTEND:20270207T150000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270207T130000Z
+SEQUENCE:0
+SUMMARY:Team Esbjerg vs. RK Krim OTP Group Mercator
+UID:d6c5528a-70c4-43c2-8aaf-349671828206
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nTertnes Bergen vs. HC Lokomotiva Zagreb\nEHF European League 
+ Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020904016
+ /TertnesBergen-HCLokomotivaZagreb/
+DTEND:20270207T150000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270207T130000Z
+SEQUENCE:0
+SUMMARY:Tertnes Bergen vs. HC Lokomotiva Zagreb
+UID:e5d8311f-f610-472f-b2f9-0599f77bbca1
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nMOL Esztergom vs. CSM Corona Brasov\nEHF European League Wome
+ n\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020904032/MOL
+ Esztergom-CSMCoronaBrasov/
+DTEND:20270207T150000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270207T130000Z
+SEQUENCE:0
+SUMMARY:MOL Esztergom vs. CSM Corona Brasov
+UID:ec28efc2-9692-4823-bc4b-0c4b07d16291
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nThüringer HC vs. IK Sävehof\nEHF European League Women\nGro
+ up Phase\nhttp://www.eurohandball.com/en/matches/202712020904043/Thüringe
+ rHC-IKSävehof/
+DTEND:20270207T150000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270207T130000Z
+SEQUENCE:0
+SUMMARY:Thüringer HC vs. IK Sävehof
+UID:a84d1806-57c3-45aa-9777-f9d8e5a80bf8
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nIkast Håndbold vs. Larvik\nEHF European League Women\nGroup 
+ Phase\nhttp://www.eurohandball.com/en/matches/202712020904011/IkastHåndbo
+ ld-Larvik/
+DTEND:20270207T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270207T150000Z
+SEQUENCE:0
+SUMMARY:Ikast Håndbold vs. Larvik
+UID:e53ebaed-1aac-4c42-be01-d2387a03be88
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nCSM Bucuresti vs. BV Borussia Dortmund\nEHF Champions League 
+ Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020101046
+ /CSMBucuresti-BVBorussiaDortmund/
+DTEND:20270207T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270207T150000Z
+SEQUENCE:0
+SUMMARY:CSM Bucuresti vs. BV Borussia Dortmund
+UID:4f8da2fa-0b0d-4e6e-bb24-1eb3aa3a91a4
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nDVSC Skyline vs. Viborg HK\nEHF European League Women\nGroup 
+ Phase\nhttp://www.eurohandball.com/en/matches/202712020904023/DVSCSkyline-
+ ViborgHK/
+DTEND:20270207T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270207T170000Z
+SEQUENCE:0
+SUMMARY:DVSC Skyline vs. Viborg HK
+UID:3210649d-a5ff-4cd0-ab33-b095ed196292
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP12-A vs. P12-B\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903023/P12A-P12
+ B/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P12-A vs. P12-B
+UID:02e4de52-f543-41ee-958f-bb2a4cf470fc
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP12-B vs. P12-A\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903024/P12B-P12
+ A/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P12-B vs. P12-A
+UID:ad930d73-ef1d-4ea2-9531-fddd7fcb3bc6
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP13-A vs. P13-B\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903025/P13A-P13
+ B/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P13-A vs. P13-B
+UID:c40a48c4-82b5-4ae4-a577-c12aa0ff499b
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP13-B vs. P13-A\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903026/P13B-P13
+ A/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P13-B vs. P13-A
+UID:fdd1f86f-a47a-4a1e-9a12-990839d6d595
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP14-A vs. P14-B\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903027/P14A-P14
+ B/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P14-A vs. P14-B
+UID:ea2f6ae8-7b6a-4619-bc82-138c423025e0
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP14-B vs. P14-A\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903028/P14B-P14
+ A/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P14-B vs. P14-A
+UID:3c63bb6b-e8d0-4ab9-b14a-37564470903e
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP01-A vs. P01-B\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903001/P01A-P01
+ B/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P01-A vs. P01-B
+UID:60fd8c52-8898-4f15-ae2b-2da1a1923042
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP01-B vs. P01-A\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903002/P01B-P01
+ A/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P01-B vs. P01-A
+UID:7ccb5645-4993-4220-b38f-61058e0e4e65
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP02-A vs. P02-B\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903003/P02A-P02
+ B/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P02-A vs. P02-B
+UID:b966eb36-dde4-4966-b290-a3f650e7dd48
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP02-B vs. P02-A\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903004/P02B-P02
+ A/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P02-B vs. P02-A
+UID:68321553-6549-41f7-bf6c-c20300c9888b
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP03-A vs. P03-B\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903005/P03A-P03
+ B/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P03-A vs. P03-B
+UID:006a2332-f0d2-45b0-8d5c-e7acc4d92f4e
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP03-B vs. P03-A\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903006/P03B-P03
+ A/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P03-B vs. P03-A
+UID:109e5c71-6428-4549-b8e2-a37e135118b5
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP04-A vs. P04-B\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903007/P04A-P04
+ B/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P04-A vs. P04-B
+UID:777308b4-8a8b-40fe-9ff3-888448ba735d
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP04-B vs. P04-A\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903008/P04B-P04
+ A/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P04-B vs. P04-A
+UID:8033757a-ebd2-46a3-8293-3f1b8a7f5e7a
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP05-A vs. P05-B\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903009/P05A-P05
+ B/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P05-A vs. P05-B
+UID:59ef99b7-a927-4f0d-83c2-bba84c79612b
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP05-B vs. P05-A\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903010/P05B-P05
+ A/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P05-B vs. P05-A
+UID:cc91d28d-9d42-424c-8c75-5c094b122c48
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP06-A vs. P06-B\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903011/P06A-P06
+ B/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P06-A vs. P06-B
+UID:1b0c22d9-db91-4976-9f55-08ea470dc663
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP06-B vs. P06-A\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903012/P06B-P06
+ A/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P06-B vs. P06-A
+UID:12ce9d6b-266c-4e5a-97f1-d021cb12d9e9
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP07-A vs. P07-B\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903013/P07A-P07
+ B/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P07-A vs. P07-B
+UID:c98f7d44-0016-47aa-81ff-57c3189ab4d1
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP07-B vs. P07-A\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903014/P07B-P07
+ A/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P07-B vs. P07-A
+UID:47f39efe-7a16-4648-b185-dbee5b732897
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP08-A vs. P08-B\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903015/P08A-P08
+ B/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P08-A vs. P08-B
+UID:ff26bf22-5a63-450e-abc8-f5cb4f50745a
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP08-B vs. P08-A\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903016/P08B-P08
+ A/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P08-B vs. P08-A
+UID:383709ee-8a17-48f7-acf9-5f48d4182391
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP09-A vs. P09-B\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903017/P09A-P09
+ B/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P09-A vs. P09-B
+UID:b9c625a4-7843-4b15-8490-98e125a3f09b
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP09-B vs. P09-A\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903018/P09B-P09
+ A/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P09-B vs. P09-A
+UID:73d99600-501d-46a0-a5c3-a910eeba24fc
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP10-A vs. P10-B\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903019/P10A-P10
+ B/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P10-A vs. P10-B
+UID:08e9e98d-2d1d-4ac5-9fe1-0bb204c7c7d8
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP10-B vs. P10-A\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903020/P10B-P10
+ A/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P10-B vs. P10-A
+UID:aa51a701-1a78-49bc-8284-46e56b624ddc
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP11-A vs. P11-B\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903021/P11A-P11
+ B/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P11-A vs. P11-B
+UID:b2d3976c-0c5f-4675-8ff8-25602106382a
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP11-B vs. P11-A\nEHF European League Men\nPlay-Offs\nhttp://e
+ hfel.eurohandball.com/men/2026-27/matches/details/202711020903022/P11B-P11
+ A/
+DTEND:20270209T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270209T000000Z
+SEQUENCE:0
+SUMMARY:P11-B vs. P11-A
+UID:55b8db5b-0b14-43fb-ad48-1603ecacfa7a
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nOne Veszprém HC vs. Orlen Wisla Plock\nEHF Champions League 
+ Men\nMain Round\nhttp://ehfcl.eurohandball.com/men/2026-27/matches/details
+ /202711020103013/OneVeszprémHC-OrlenWislaPlock/
+DTEND:20270210T194500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270210T174500Z
+SEQUENCE:0
+SUMMARY:One Veszprém HC vs. Orlen Wisla Plock
+UID:0c997e6c-83c1-4bd2-8439-e601b99b4932
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nSC Magdeburg vs. GOG\nEHF Champions League Men\nMain Round\nh
+ ttp://ehfcl.eurohandball.com/men/2026-27/matches/details/202711020103037/S
+ CMagdeburg-GOG/
+DTEND:20270210T214500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270210T194500Z
+SEQUENCE:0
+SUMMARY:SC Magdeburg vs. GOG
+UID:9185406f-2759-468a-a034-0a520af18087
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nFüchse Berlin vs. Aalborg Håndbold\nEHF Champions League Me
+ n\nMain Round\nhttp://ehfcl.eurohandball.com/men/2026-27/matches/details/2
+ 02711020103014/FüchseBerlin-AalborgHåndbold/
+DTEND:20270211T194500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270211T174500Z
+SEQUENCE:0
+SUMMARY:Füchse Berlin vs. Aalborg Håndbold
+UID:9f53fef2-27d1-4a8b-bae4-710603820d50
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nIndustria Kielce vs. Dinamo Bucuresti\nEHF Champions League M
+ en\nMain Round\nhttp://ehfcl.eurohandball.com/men/2026-27/matches/details/
+ 202711020103038/IndustriaKielce-DinamoBucuresti/
+DTEND:20270211T194500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270211T174500Z
+SEQUENCE:0
+SUMMARY:Industria Kielce vs. Dinamo Bucuresti
+UID:d5408987-0a53-40b8-b81e-658c2a7457d6
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nBarça vs. Sporting Clube de Portugal\nEHF Champions League M
+ en\nMain Round\nhttp://ehfcl.eurohandball.com/men/2026-27/matches/details/
+ 202711020103039/Barça-SportingClubedePortugal/
+DTEND:20270211T214500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270211T194500Z
+SEQUENCE:0
+SUMMARY:Barça vs. Sporting Clube de Portugal
+UID:8688172d-75ec-4c02-8281-a13bbd691876
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nParis Saint-Germain vs. MT Melsungen\nEHF Champions League Me
+ n\nMain Round\nhttp://ehfcl.eurohandball.com/men/2026-27/matches/details/2
+ 02711020103015/ParisSaintGermain-MTMelsungen/
+DTEND:20270211T214500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270211T194500Z
+SEQUENCE:0
+SUMMARY:Paris Saint-Germain vs. MT Melsungen
+UID:aa4ded67-d232-4995-acc9-614e3c5544e5
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP01-A vs. P01-B\nEHF European Cup Women\nQuarter-finals\nhttp
+ ://www.eurohandball.com/en/matches/202712020705001/P01A-P01B/
+DTEND:20270213T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270213T000000Z
+SEQUENCE:0
+SUMMARY:P01-A vs. P01-B
+UID:34bf3212-e0d6-4ae3-adf2-b958f5f043fb
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP02-A vs. P02-B\nEHF European Cup Women\nQuarter-finals\nhttp
+ ://www.eurohandball.com/en/matches/202712020705003/P02A-P02B/
+DTEND:20270213T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270213T000000Z
+SEQUENCE:0
+SUMMARY:P02-A vs. P02-B
+UID:5e25f92a-a666-4d80-aa7e-b8459b892f89
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP03-A vs. P03-B\nEHF European Cup Women\nQuarter-finals\nhttp
+ ://www.eurohandball.com/en/matches/202712020705005/P03A-P03B/
+DTEND:20270213T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270213T000000Z
+SEQUENCE:0
+SUMMARY:P03-A vs. P03-B
+UID:7a0b9e97-5bb0-4fc3-8a61-6e44bfec30d3
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP04-A vs. P04-B\nEHF European Cup Women\nQuarter-finals\nhttp
+ ://www.eurohandball.com/en/matches/202712020705007/P04A-P04B/
+DTEND:20270213T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270213T000000Z
+SEQUENCE:0
+SUMMARY:P04-A vs. P04-B
+UID:ec27750e-4ff4-489a-b9f8-dc9ab5b7fb7b
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP01-A vs. P01-B\nEHF European Cup Men\nLast 16\nhttp://www.eu
+ rohandball.com/en/matches/202711020704001/P01A-P01B/
+DTEND:20270213T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270213T000000Z
+SEQUENCE:0
+SUMMARY:P01-A vs. P01-B
+UID:2a748413-faad-4b6d-956c-2318da109d62
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP02-A vs. P02-B\nEHF European Cup Men\nLast 16\nhttp://www.eu
+ rohandball.com/en/matches/202711020704003/P02A-P02B/
+DTEND:20270213T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270213T000000Z
+SEQUENCE:0
+SUMMARY:P02-A vs. P02-B
+UID:16b8eab1-76e7-4786-a521-3b135deab4d9
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP03-A vs. P03-B\nEHF European Cup Men\nLast 16\nhttp://www.eu
+ rohandball.com/en/matches/202711020704005/P03A-P03B/
+DTEND:20270213T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270213T000000Z
+SEQUENCE:0
+SUMMARY:P03-A vs. P03-B
+UID:c76af7fc-bba4-46ad-8020-c80891a13c7f
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP04-A vs. P04-B\nEHF European Cup Men\nLast 16\nhttp://www.eu
+ rohandball.com/en/matches/202711020704007/P04A-P04B/
+DTEND:20270213T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270213T000000Z
+SEQUENCE:0
+SUMMARY:P04-A vs. P04-B
+UID:3b4d1102-03ed-4bdd-8cbb-ae2e2a76ef41
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP05-A vs. P05-B\nEHF European Cup Men\nLast 16\nhttp://www.eu
+ rohandball.com/en/matches/202711020704009/P05A-P05B/
+DTEND:20270213T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270213T000000Z
+SEQUENCE:0
+SUMMARY:P05-A vs. P05-B
+UID:6988d20b-314a-476f-8930-2c95c1b2fa5e
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP06-A vs. P06-B\nEHF European Cup Men\nLast 16\nhttp://www.eu
+ rohandball.com/en/matches/202711020704011/P06A-P06B/
+DTEND:20270213T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270213T000000Z
+SEQUENCE:0
+SUMMARY:P06-A vs. P06-B
+UID:81aa878a-9103-4b25-bbab-672937e4385f
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP07-A vs. P07-B\nEHF European Cup Men\nLast 16\nhttp://www.eu
+ rohandball.com/en/matches/202711020704013/P07A-P07B/
+DTEND:20270213T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270213T000000Z
+SEQUENCE:0
+SUMMARY:P07-A vs. P07-B
+UID:031873a5-93f4-431f-bf40-a468945ca54f
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP08-A vs. P08-B\nEHF European Cup Men\nLast 16\nhttp://www.eu
+ rohandball.com/en/matches/202711020704015/P08A-P08B/
+DTEND:20270213T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270213T000000Z
+SEQUENCE:0
+SUMMARY:P08-A vs. P08-B
+UID:0df6234e-4cd6-4a89-ab19-20f64ee0e64e
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nStorhamar Håndball Elite vs. HSG Blomberg-Lippe\nEHF Champio
+ ns League Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/20271
+ 2020101092/StorhamarHåndballElite-HSGBlombergLippe/
+DTEND:20270213T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270213T150000Z
+SEQUENCE:0
+SUMMARY:Storhamar Håndball Elite vs. HSG Blomberg-Lippe
+UID:b12816f9-c75b-4406-80d2-45fb3c415d64
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nOTP Group Buducnost vs. CSM Bucuresti\nEHF Champions League W
+ omen\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020101050/
+ OTPGroupBuducnost-CSMBucuresti/
+DTEND:20270213T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270213T150000Z
+SEQUENCE:0
+SUMMARY:OTP Group Buducnost vs. CSM Bucuresti
+UID:1ca826fc-0615-4f28-b06e-53ea69c0f6c1
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nHC Lokomotiva Zagreb vs. Viborg HK\nEHF European League Women
+ \nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020904014/HCLo
+ komotivaZagreb-ViborgHK/
+DTEND:20270213T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270213T150000Z
+SEQUENCE:0
+SUMMARY:HC Lokomotiva Zagreb vs. Viborg HK
+UID:f1e75381-3a47-458c-885a-429caf354bd6
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nMOL Esztergom vs. JDA Bourgogne Dijon\nEHF European League Wo
+ men\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020904033/M
+ OLEsztergom-JDABourgogneDijon/
+DTEND:20270213T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270213T150000Z
+SEQUENCE:0
+SUMMARY:MOL Esztergom vs. JDA Bourgogne Dijon
+UID:0b256021-d1b0-428b-b933-c8429e8def4b
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nHC Podravka vs. Odense Håndbold\nEHF Champions League Women\
+ nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020101107/HCPod
+ ravka-OdenseHåndbold/
+DTEND:20270213T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270213T170000Z
+SEQUENCE:0
+SUMMARY:HC Podravka vs. Odense Håndbold
+UID:b9c499b6-3c05-4c82-951c-3cbc74443e2f
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nTertnes Bergen vs. DVSC Skyline\nEHF European League Women\nG
+ roup Phase\nhttp://www.eurohandball.com/en/matches/202712020904021/Tertnes
+ Bergen-DVSCSkyline/
+DTEND:20270213T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270213T170000Z
+SEQUENCE:0
+SUMMARY:Tertnes Bergen vs. DVSC Skyline
+UID:297c52f3-afad-4139-b169-94a7e7b88093
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nCSM Corona Brasov vs. Costa del Sol Málaga\nEHF European Lea
+ gue Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/20271202090
+ 4034/CSMCoronaBrasov-CostadelSolMálaga/
+DTEND:20270213T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270213T170000Z
+SEQUENCE:0
+SUMMARY:CSM Corona Brasov vs. Costa del Sol Málaga
+UID:332d5362-8e6b-4df6-952c-878d2f26275d
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nSport Lisboa e Benfica vs. Thüringer HC\nEHF European League
+  Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/20271202090404
+ 5/SportLisboaeBenfica-ThüringerHC/
+DTEND:20270213T210000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270213T190000Z
+SEQUENCE:0
+SUMMARY:Sport Lisboa e Benfica vs. Thüringer HC
+UID:5a2dce2d-3878-4cbd-92f1-4e762337f4ee
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nRK Krim OTP Group Mercator vs. FTC-Toyota Kovács\nEHF Champi
+ ons League Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/2027
+ 12020101051/RKKrimOTPGroupMercator-FTCToyotaKovács/
+DTEND:20270214T150000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270214T130000Z
+SEQUENCE:0
+SUMMARY:RK Krim OTP Group Mercator vs. FTC-Toyota Kovács
+UID:a7e7e16c-d440-44f3-838c-47cf8b846130
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nBV Borussia Dortmund vs. Brest Bretagne Handball\nEHF Champio
+ ns League Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/20271
+ 2020101052/BVBorussiaDortmund-BrestBretagneHandball/
+DTEND:20270214T150000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270214T130000Z
+SEQUENCE:0
+SUMMARY:BV Borussia Dortmund vs. Brest Bretagne Handball
+UID:337c6ec6-b673-4365-8381-931898420776
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nH.C. Dunarea Braila vs. Ikast Håndbold\nEHF European League 
+ Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020904005
+ /HCDunareaBraila-IkastHåndbold/
+DTEND:20270214T150000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270214T130000Z
+SEQUENCE:0
+SUMMARY:H.C. Dunarea Braila vs. Ikast Håndbold
+UID:8089c7d4-f9c7-4247-9dd2-d8f0140e84bd
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nSola Håndballklubb vs. Team Esbjerg\nEHF Champions League Wo
+ men\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020101049/S
+ olaHåndballklubb-TeamEsbjerg/
+DTEND:20270214T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270214T150000Z
+SEQUENCE:0
+SUMMARY:Sola Håndballklubb vs. Team Esbjerg
+UID:d6deaa4e-a191-4880-86ad-f2b0d0d0ca65
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nGloria Bistrita vs. Metz Handball\nEHF Champions League Women
+ \nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020101089/Glor
+ iaBistrita-MetzHandball/
+DTEND:20270214T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270214T150000Z
+SEQUENCE:0
+SUMMARY:Gloria Bistrita vs. Metz Handball
+UID:1cb5c0c0-d45c-4b15-bfaa-5955e0d4d1d6
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nNykøbing Falster Håndbold vs. Györi Audi ETO KC\nEHF Champ
+ ions League Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202
+ 712020101106/NykøbingFalsterHåndbold-GyöriAudiETOKC/
+DTEND:20270214T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270214T170000Z
+SEQUENCE:0
+SUMMARY:Nykøbing Falster Håndbold vs. Györi Audi ETO KC
+UID:087ec705-4414-413e-9a3c-05f6c7a0d04c
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nSuper Amara Bera Bera vs. Larvik\nEHF European League Women\n
+ Group Phase\nhttp://www.eurohandball.com/en/matches/202712020904008/SuperA
+ maraBeraBera-Larvik/
+DTEND:20270214T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270214T170000Z
+SEQUENCE:0
+SUMMARY:Super Amara Bera Bera vs. Larvik
+UID:0a106384-6e5a-4b81-8962-84e783b9739d
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nSCM Ramnicu Valcea vs. IK Sävehof\nEHF European League Women
+ \nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020904046/SCMR
+ amnicuValcea-IKSävehof/
+DTEND:20270214T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270214T170000Z
+SEQUENCE:0
+SUMMARY:SCM Ramnicu Valcea vs. IK Sävehof
+UID:10b651cc-66ed-4617-9342-1b9a2dae40d9
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nAalborg Håndbold vs. One Veszprém HC\nEHF Champions League 
+ Men\nMain Round\nhttp://ehfcl.eurohandball.com/men/2026-27/matches/details
+ /202711020103016/AalborgHåndbold-OneVeszprémHC/
+DTEND:20270217T194500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270217T174500Z
+SEQUENCE:0
+SUMMARY:Aalborg Håndbold vs. One Veszprém HC
+UID:e9e08883-aa7b-4d28-a539-bc8fe3f6ee9a
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nDinamo Bucuresti vs. SC Magdeburg\nEHF Champions League Men\n
+ Main Round\nhttp://ehfcl.eurohandball.com/men/2026-27/matches/details/2027
+ 11020103040/DinamoBucuresti-SCMagdeburg/
+DTEND:20270217T194500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270217T174500Z
+SEQUENCE:0
+SUMMARY:Dinamo Bucuresti vs. SC Magdeburg
+UID:6e0bb773-bdce-47a1-973f-913b3d429401
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nOrlen Wisla Plock vs. Paris Saint-Germain\nEHF Champions Leag
+ ue Men\nMain Round\nhttp://ehfcl.eurohandball.com/men/2026-27/matches/deta
+ ils/202711020103017/OrlenWislaPlock-ParisSaintGermain/
+DTEND:20270217T214500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270217T194500Z
+SEQUENCE:0
+SUMMARY:Orlen Wisla Plock vs. Paris Saint-Germain
+UID:901b0c43-5928-4432-9636-764ba1fea71b
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nMT Melsungen vs. Füchse Berlin\nEHF Champions League Men\nMa
+ in Round\nhttp://ehfcl.eurohandball.com/men/2026-27/matches/details/202711
+ 020103018/MTMelsungen-FüchseBerlin/
+DTEND:20270218T194500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270218T174500Z
+SEQUENCE:0
+SUMMARY:MT Melsungen vs. Füchse Berlin
+UID:8943918a-69f8-4e6d-b1d7-31a16d8abfbb
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nSporting Clube de Portugal vs. Industria Kielce\nEHF Champion
+ s League Men\nMain Round\nhttp://ehfcl.eurohandball.com/men/2026-27/matche
+ s/details/202711020103041/SportingClubedePortugal-IndustriaKielce/
+DTEND:20270218T214500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270218T194500Z
+SEQUENCE:0
+SUMMARY:Sporting Clube de Portugal vs. Industria Kielce
+UID:ad82dcbf-8a27-48e4-a643-c57ce08cae55
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nGOG vs. Barça\nEHF Champions League Men\nMain Round\nhttp://
+ ehfcl.eurohandball.com/men/2026-27/matches/details/202711020103042/GOG-Bar
+ ça/
+DTEND:20270218T214500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270218T194500Z
+SEQUENCE:0
+SUMMARY:GOG vs. Barça
+UID:3871de34-e9ac-44f2-b7a3-e0ffaa62000a
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP01-B vs. P01-A\nEHF European Cup Women\nQuarter-finals\nhttp
+ ://www.eurohandball.com/en/matches/202712020705002/P01B-P01A/
+DTEND:20270220T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270220T000000Z
+SEQUENCE:0
+SUMMARY:P01-B vs. P01-A
+UID:1d85c70e-0cf8-4b19-9adc-15cca3950d67
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP02-B vs. P02-A\nEHF European Cup Women\nQuarter-finals\nhttp
+ ://www.eurohandball.com/en/matches/202712020705004/P02B-P02A/
+DTEND:20270220T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270220T000000Z
+SEQUENCE:0
+SUMMARY:P02-B vs. P02-A
+UID:b0317ad7-b5c8-455b-9c81-ce44e01dc526
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP03-B vs. P03-A\nEHF European Cup Women\nQuarter-finals\nhttp
+ ://www.eurohandball.com/en/matches/202712020705006/P03B-P03A/
+DTEND:20270220T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270220T000000Z
+SEQUENCE:0
+SUMMARY:P03-B vs. P03-A
+UID:62374518-c7a8-47c6-9c5d-4a1962f33d5a
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP04-B vs. P04-A\nEHF European Cup Women\nQuarter-finals\nhttp
+ ://www.eurohandball.com/en/matches/202712020705008/P04B-P04A/
+DTEND:20270220T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270220T000000Z
+SEQUENCE:0
+SUMMARY:P04-B vs. P04-A
+UID:9125a50b-69c3-48ed-8a2a-f2551ecdcda9
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP01-B vs. P01-A\nEHF European Cup Men\nLast 16\nhttp://www.eu
+ rohandball.com/en/matches/202711020704002/P01B-P01A/
+DTEND:20270220T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270220T000000Z
+SEQUENCE:0
+SUMMARY:P01-B vs. P01-A
+UID:5bcbb5e1-70fc-4a95-aeda-202afa0ee16a
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP02-B vs. P02-A\nEHF European Cup Men\nLast 16\nhttp://www.eu
+ rohandball.com/en/matches/202711020704004/P02B-P02A/
+DTEND:20270220T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270220T000000Z
+SEQUENCE:0
+SUMMARY:P02-B vs. P02-A
+UID:0a3b078d-3d3a-4a09-b8a6-742efb17124e
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP03-B vs. P03-A\nEHF European Cup Men\nLast 16\nhttp://www.eu
+ rohandball.com/en/matches/202711020704006/P03B-P03A/
+DTEND:20270220T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270220T000000Z
+SEQUENCE:0
+SUMMARY:P03-B vs. P03-A
+UID:514d56a1-2031-4d78-938c-362d1f44e898
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP04-B vs. P04-A\nEHF European Cup Men\nLast 16\nhttp://www.eu
+ rohandball.com/en/matches/202711020704008/P04B-P04A/
+DTEND:20270220T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270220T000000Z
+SEQUENCE:0
+SUMMARY:P04-B vs. P04-A
+UID:21d8b628-be08-4a58-8aeb-8aa0deb22997
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP05-B vs. P05-A\nEHF European Cup Men\nLast 16\nhttp://www.eu
+ rohandball.com/en/matches/202711020704010/P05B-P05A/
+DTEND:20270220T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270220T000000Z
+SEQUENCE:0
+SUMMARY:P05-B vs. P05-A
+UID:a45fc4e1-32dc-4c4e-be45-74b4681c0313
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP06-B vs. P06-A\nEHF European Cup Men\nLast 16\nhttp://www.eu
+ rohandball.com/en/matches/202711020704012/P06B-P06A/
+DTEND:20270220T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270220T000000Z
+SEQUENCE:0
+SUMMARY:P06-B vs. P06-A
+UID:402da3d5-3ddd-49ca-9b19-b3418fc069c4
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP07-B vs. P07-A\nEHF European Cup Men\nLast 16\nhttp://www.eu
+ rohandball.com/en/matches/202711020704014/P07B-P07A/
+DTEND:20270220T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270220T000000Z
+SEQUENCE:0
+SUMMARY:P07-B vs. P07-A
+UID:ec161cb3-2b5f-4afc-b014-877662770b95
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nP08-B vs. P08-A\nEHF European Cup Men\nLast 16\nhttp://www.eu
+ rohandball.com/en/matches/202711020704016/P08B-P08A/
+DTEND:20270220T020000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270220T000000Z
+SEQUENCE:0
+SUMMARY:P08-B vs. P08-A
+UID:4f8e10cc-ed84-4727-a7d0-c490c39de6d0
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nIkast Håndbold vs. Super Amara Bera Bera\nEHF European Leagu
+ e Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/2027120209040
+ 01/IkastHåndbold-SuperAmaraBeraBera/
+DTEND:20270220T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270220T150000Z
+SEQUENCE:0
+SUMMARY:Ikast Håndbold vs. Super Amara Bera Bera
+UID:8af2e0ee-6573-4f27-aebc-607e346b5013
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nLarvik vs. H.C. Dunarea Braila\nEHF European League Women\nGr
+ oup Phase\nhttp://www.eurohandball.com/en/matches/202712020904010/Larvik-H
+ CDunareaBraila/
+DTEND:20270220T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270220T150000Z
+SEQUENCE:0
+SUMMARY:Larvik vs. H.C. Dunarea Braila
+UID:f7caa04f-a273-439c-a2aa-a78f06058ee9
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nOdense Håndbold vs. Nykøbing Falster Håndbold\nEHF Champio
+ ns League Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/20271
+ 2020101112/OdenseHåndbold-NykøbingFalsterHåndbold/
+DTEND:20270220T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270220T170000Z
+SEQUENCE:0
+SUMMARY:Odense Håndbold vs. Nykøbing Falster Håndbold
+UID:57ae50ec-3b0d-408f-9548-f993c25980ba
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nGyöri Audi ETO KC vs. HC Podravka\nEHF Champions League Wome
+ n\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020101109/Gy
+ öriAudiETOKC-HCPodravka/
+DTEND:20270220T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270220T170000Z
+SEQUENCE:0
+SUMMARY:Györi Audi ETO KC vs. HC Podravka
+UID:a3c33fd4-fc96-4f70-af02-5c16a3796025
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nMetz Handball vs. Storhamar Håndball Elite\nEHF Champions Le
+ ague Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/2027120201
+ 01110/MetzHandball-StorhamarHåndballElite/
+DTEND:20270220T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270220T170000Z
+SEQUENCE:0
+SUMMARY:Metz Handball vs. Storhamar Håndball Elite
+UID:c6042206-2514-4644-80c4-753dae70c448
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nGloria Bistrita vs. HSG Blomberg-Lippe\nEHF Champions League 
+ Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020101111
+ /GloriaBistrita-HSGBlombergLippe/
+DTEND:20270220T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270220T170000Z
+SEQUENCE:0
+SUMMARY:Gloria Bistrita vs. HSG Blomberg-Lippe
+UID:9947e3dc-cbb2-4e88-8e86-94c8aa4a6fb9
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nCosta del Sol Málaga vs. MOL Esztergom\nEHF European League 
+ Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020904036
+ /CostadelSolMálaga-MOLEsztergom/
+DTEND:20270220T210000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270220T190000Z
+SEQUENCE:0
+SUMMARY:Costa del Sol Málaga vs. MOL Esztergom
+UID:62e6d50b-b5fc-4e7b-b3df-555e4aa70025
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nJDA Bourgogne Dijon vs. CSM Corona Brasov\nEHF European Leagu
+ e Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/2027120209040
+ 35/JDABourgogneDijon-CSMCoronaBrasov/
+DTEND:20270220T210000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270220T190000Z
+SEQUENCE:0
+SUMMARY:JDA Bourgogne Dijon vs. CSM Corona Brasov
+UID:69fb59e2-03f6-412b-b3d8-83fa8aecb8db
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nDVSC Skyline vs. HC Lokomotiva Zagreb\nEHF European League Wo
+ men\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020904019/D
+ VSCSkyline-HCLokomotivaZagreb/
+DTEND:20270221T150000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270221T130000Z
+SEQUENCE:0
+SUMMARY:DVSC Skyline vs. HC Lokomotiva Zagreb
+UID:9967615f-3282-4828-95d7-c4fe2fc71cd4
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nViborg HK vs. Tertnes Bergen\nEHF European League Women\nGrou
+ p Phase\nhttp://www.eurohandball.com/en/matches/202712020904018/ViborgHK-T
+ ertnesBergen/
+DTEND:20270221T150000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270221T130000Z
+SEQUENCE:0
+SUMMARY:Viborg HK vs. Tertnes Bergen
+UID:f001ad1d-f525-49a1-af55-85aa37d0d868
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nFTC-Toyota Kovács vs. OTP Group Buducnost\nEHF Champions Lea
+ gue Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/20271202010
+ 1056/FTCToyotaKovács-OTPGroupBuducnost/
+DTEND:20270221T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270221T150000Z
+SEQUENCE:0
+SUMMARY:FTC-Toyota Kovács vs. OTP Group Buducnost
+UID:cf6c4e4f-97c3-4208-ab10-c1d225cb8a6d
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nBrest Bretagne Handball vs. Sola Håndballklubb\nEHF Champion
+ s League Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712
+ 020101055/BrestBretagneHandball-SolaHåndballklubb/
+DTEND:20270221T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270221T150000Z
+SEQUENCE:0
+SUMMARY:Brest Bretagne Handball vs. Sola Håndballklubb
+UID:207d3e28-072a-4965-a1f8-f069121c9d8d
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nTeam Esbjerg vs. BV Borussia Dortmund\nEHF Champions League W
+ omen\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020101054/
+ TeamEsbjerg-BVBorussiaDortmund/
+DTEND:20270221T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270221T150000Z
+SEQUENCE:0
+SUMMARY:Team Esbjerg vs. BV Borussia Dortmund
+UID:74f37c77-8574-4ef7-aef6-653bdde6604a
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nCSM Bucuresti vs. RK Krim OTP Group Mercator\nEHF Champions L
+ eague Women\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020
+ 101053/CSMBucuresti-RKKrimOTPGroupMercator/
+DTEND:20270221T170000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270221T150000Z
+SEQUENCE:0
+SUMMARY:CSM Bucuresti vs. RK Krim OTP Group Mercator
+UID:5d3ca11f-7898-4337-a850-ea4d7a30246a
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nIK Sävehof vs. Sport Lisboa e Benfica\nEHF European League W
+ omen\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020904048/
+ IKSävehof-SportLisboaeBenfica/
+DTEND:20270221T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270221T170000Z
+SEQUENCE:0
+SUMMARY:IK Sävehof vs. Sport Lisboa e Benfica
+UID:f45f7f61-b3ea-4bf2-96af-8f2d3129d37c
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nThüringer HC vs. SCM Ramnicu Valcea\nEHF European League Wom
+ en\nGroup Phase\nhttp://www.eurohandball.com/en/matches/202712020904047/Th
+ üringerHC-SCMRamnicuValcea/
+DTEND:20270221T190000Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270221T170000Z
+SEQUENCE:0
+SUMMARY:Thüringer HC vs. SCM Ramnicu Valcea
+UID:04d82c4b-222b-46d1-bbe3-292b752b53a6
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nOne Veszprém HC vs. Paris Saint-Germain\nEHF Champions Leagu
+ e Men\nMain Round\nhttp://ehfcl.eurohandball.com/men/2026-27/matches/detai
+ ls/202711020103019/OneVeszprémHC-ParisSaintGermain/
+DTEND:20270224T194500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270224T174500Z
+SEQUENCE:0
+SUMMARY:One Veszprém HC vs. Paris Saint-Germain
+UID:009e9c9b-cc26-48a9-9a48-9df3e07db7f8
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nAalborg Håndbold vs. MT Melsungen\nEHF Champions League Men\
+ nMain Round\nhttp://ehfcl.eurohandball.com/men/2026-27/matches/details/202
+ 711020103020/AalborgHåndbold-MTMelsungen/
+DTEND:20270224T194500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270224T174500Z
+SEQUENCE:0
+SUMMARY:Aalborg Håndbold vs. MT Melsungen
+UID:b7f8fe4e-8717-41fd-a9c9-371604006873
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nSC Magdeburg vs. Barça\nEHF Champions League Men\nMain Round
+ \nhttp://ehfcl.eurohandball.com/men/2026-27/matches/details/20271102010304
+ 3/SCMagdeburg-Barça/
+DTEND:20270224T214500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270224T194500Z
+SEQUENCE:0
+SUMMARY:SC Magdeburg vs. Barça
+UID:97947dae-1fec-447e-a624-e16d10fd6113
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nIndustria Kielce vs. GOG\nEHF Champions League Men\nMain Roun
+ d\nhttp://ehfcl.eurohandball.com/men/2026-27/matches/details/2027110201030
+ 45/IndustriaKielce-GOG/
+DTEND:20270225T194500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270225T174500Z
+SEQUENCE:0
+SUMMARY:Industria Kielce vs. GOG
+UID:51b904a3-df85-4774-a756-a4b77e792b0f
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nDinamo Bucuresti vs. Sporting Clube de Portugal\nEHF Champion
+ s League Men\nMain Round\nhttp://ehfcl.eurohandball.com/men/2026-27/matche
+ s/details/202711020103044/DinamoBucuresti-SportingClubedePortugal/
+DTEND:20270225T194500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270225T174500Z
+SEQUENCE:0
+SUMMARY:Dinamo Bucuresti vs. Sporting Clube de Portugal
+UID:b6856adb-b8c0-4b1a-8108-6b2707d10cd4
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nFüchse Berlin vs. Orlen Wisla Plock\nEHF Champions League Me
+ n\nMain Round\nhttp://ehfcl.eurohandball.com/men/2026-27/matches/details/2
+ 02711020103021/FüchseBerlin-OrlenWislaPlock/
+DTEND:20270225T214500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270225T194500Z
+SEQUENCE:0
+SUMMARY:Füchse Berlin vs. Orlen Wisla Plock
+UID:ba9e6a5e-c739-4db3-a21f-34735ba4d65c
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nSporting Clube de Portugal vs. SC Magdeburg\nEHF Champions Le
+ ague Men\nMain Round\nhttp://ehfcl.eurohandball.com/men/2026-27/matches/de
+ tails/202711020103047/SportingClubedePortugal-SCMagdeburg/
+DTEND:20270303T194500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270303T174500Z
+SEQUENCE:0
+SUMMARY:Sporting Clube de Portugal vs. SC Magdeburg
+UID:3ea6d479-0ac5-480a-8d08-b494ee74a5a3
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nMT Melsungen vs. One Veszprém HC\nEHF Champions League Men\n
+ Main Round\nhttp://ehfcl.eurohandball.com/men/2026-27/matches/details/2027
+ 11020103024/MTMelsungen-OneVeszprémHC/
+DTEND:20270303T214500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270303T194500Z
+SEQUENCE:0
+SUMMARY:MT Melsungen vs. One Veszprém HC
+UID:6ac1efc3-d170-477d-a216-7862bcf33fb8
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nParis Saint-Germain vs. Füchse Berlin\nEHF Champions League 
+ Men\nMain Round\nhttp://ehfcl.eurohandball.com/men/2026-27/matches/details
+ /202711020103023/ParisSaintGermain-FüchseBerlin/
+DTEND:20270303T214500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270303T194500Z
+SEQUENCE:0
+SUMMARY:Paris Saint-Germain vs. Füchse Berlin
+UID:56fd7a61-1a2d-4b0f-a941-7d7a088d9b3a
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nOrlen Wisla Plock vs. Aalborg Håndbold\nEHF Champions League
+  Men\nMain Round\nhttp://ehfcl.eurohandball.com/men/2026-27/matches/detail
+ s/202711020103022/OrlenWislaPlock-AalborgHåndbold/
+DTEND:20270304T194500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270304T174500Z
+SEQUENCE:0
+SUMMARY:Orlen Wisla Plock vs. Aalborg Håndbold
+UID:2aa4cb02-1418-4af4-b02c-3631746c4096
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nGOG vs. Dinamo Bucuresti\nEHF Champions League Men\nMain Roun
+ d\nhttp://ehfcl.eurohandball.com/men/2026-27/matches/details/2027110201030
+ 46/GOG-DinamoBucuresti/
+DTEND:20270304T214500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270304T194500Z
+SEQUENCE:0
+SUMMARY:GOG vs. Dinamo Bucuresti
+UID:deaf0b21-fdda-428d-a353-468c4dbd9fa8
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\nBarça vs. Industria Kielce\nEHF Champions League Men\nMain R
+ ound\nhttp://ehfcl.eurohandball.com/men/2026-27/matches/details/2027110201
+ 03048/Barça-IndustriaKielce/
+DTEND:20270304T214500Z
+DTSTAMP:20261205T180944Z
+DTSTART:20270304T194500Z
+SEQUENCE:0
+SUMMARY:Barça vs. Industria Kielce
+UID:7758bd9f-4727-4483-b971-22c8b260dfbe
+END:VEVENT
+END:VCALENDAR
