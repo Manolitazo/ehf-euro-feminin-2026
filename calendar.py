@@ -1,21 +1,14 @@
 
+import hashlib
 import re
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
 import requests
 from bs4 import BeautifulSoup
-from datetime import datetime, timedelta, timezone
-from zoneinfo import ZoneInfo
-from pathlib import Path
 
-URL = "https://history.eurohandball.com/ech/women/2026/round/1"
-
-GROUPS = {
-    "A": {"Hungary", "Montenegro", "Slovenia", "Iceland"},
-    "B": {"Norway", "Romania", "Switzerland", "North Macedonia"},
-    "C": {"Denmark", "Spain", "Türkiye", "Greece"},
-    "D": {"Netherlands", "Czechia", "Austria", "Croatia"},
-    "E": {"France", "Poland", "Faroe Islands", "Ukraine"},
-    "F": {"Sweden", "Germany", "Slovakia", "Serbia"},
-}
+URL = "https://history.eurohandball.com/ech/women/2026/round/4/001807"
 
 ZONES = {
     "A": "Europe/Bucharest",
@@ -28,18 +21,27 @@ ZONES = {
     "II": "Europe/Warsaw",
 }
 
-def get_zone(text):
+GROUPS = {
+    "A": ["Slovenia", "Iceland", "Hungary", "Montenegro"],
+    "B": ["Switzerland", "North Macedonia", "Norway", "Romania"],
+    "C": ["Türkiye", "Greece", "Denmark", "Spain"],
+    "D": ["Netherlands", "Croatia", "Austria", "Czechia"],
+    "E": ["France", "Poland", "Faroe Islands", "Ukraine"],
+    "F": ["Sweden", "Germany", "Slovakia", "Serbia"],
+}
+
+def zone_for(home, away):
+    text = home + " " + away
     for group, teams in GROUPS.items():
         if any(team in text for team in teams):
             return ZONES[group]
 
-    groups = re.findall(r"[12]\./([A-F])", text)
-    if groups:
-        return ZONES["I" if any(g in "ABC" for g in groups) else "II"]
+    if re.search(r"[12]\./[ABC]", text):
+        return ZONES["I"]
 
-    return "Europe/Warsaw"
+    return ZONES["II"]
 
-def escape_ics(value):
+def esc(value):
     return (value.replace("\\", "\\\\")
                  .replace(";", "\\;")
                  .replace(",", "\\,")
@@ -52,95 +54,109 @@ def main():
         timeout=30
     )
     response.raise_for_status()
-    soup = BeautifulSoup(response.text, "html.parser")
 
+    soup = BeautifulSoup(response.text, "html.parser")
     events = []
     seen = set()
 
     for link in soup.find_all("a"):
         text = " ".join(link.stripped_strings)
-        if " VS " not in text:
+
+        match = re.search(
+            r"(?P<date>\d{2}\.\d{2}\.\d{4})"
+            r"\s*(?P<time>\d{1,2}:\d{2})?"
+            r"\s*(?P<home>.*?)\s+VS\s+"
+            r"(?P<away>.*?)"
+            r"(?=\s+\d{2}\.\d{2}\.\d{4}|$)",
+            text,
+            re.IGNORECASE
+        )
+
+        if not match:
             continue
 
-        date_match = re.search(r"(\d{2}\.\d{2}\.\d{4})", text)
-        if not date_match:
-            continue
+        day = datetime.strptime(
+            match.group("date"), "%d.%m.%Y"
+        ).date()
 
-        date_text = date_match.group(1)
-        before_vs, after_vs = text.split(" VS ", 1)
+        home = match.group("home").strip()
+        away = re.sub(
+            r"\s+\d+\s*:\s*\d+\s*$", "",
+            match.group("away")
+        ).strip()
 
-        time_match = re.search(r"(\d{1,2}:\d{2})", before_vs)
-        teams_text = before_vs[date_match.end():]
-        if time_match:
-            teams_text = before_vs[time_match.end():]
-
-        home = teams_text.strip()
-        away = re.sub(r"\s+\d+\s*:\s*\d+\s*$", "", after_vs).strip()
         if not home or not away:
             continue
 
-        key = (date_text, home, away)
+        key = f"{day}|{home}|{away}"
         if key in seen:
             continue
         seen.add(key)
 
-        day = datetime.strptime(date_text, "%d.%m.%Y").date()
-        tz = ZoneInfo(get_zone(home + " " + away))
+        uid = hashlib.sha256(key.encode()).hexdigest()
+        title = ("🇫🇷 " if "France" in key else "") + home + " - " + away
 
-        if time_match:
-            hour, minute = map(int, time_match.group(1).split(":"))
-            local_start = datetime(
+        event = [
+            "BEGIN:VEVENT",
+            f"UID:{uid}@ehf-euro-2026",
+            f"DTSTAMP:{datetime.now(timezone.utc):%Y%m%dT%H%M%SZ}",
+        ]
+
+        clock = match.group("time")
+
+        if clock:
+            hour, minute = map(int, clock.split(":"))
+            local = datetime(
                 day.year, day.month, day.day,
-                hour, minute, tzinfo=tz
+                hour, minute,
+                tzinfo=ZoneInfo(zone_for(home, away))
             )
-            start = local_start.astimezone(timezone.utc)
+            start = local.astimezone(timezone.utc)
             end = start + timedelta(minutes=90)
-            start_line = start.strftime("%Y%m%dT%H%M%SZ")
-            end_line = end.strftime("%Y%m%dT%H%M%SZ")
-            date_line = f"DTSTART:{start_line}\nDTEND:{end_line}"
+            event.extend([
+                f"DTSTART:{start:%Y%m%dT%H%M%SZ}",
+                f"DTEND:{end:%Y%m%dT%H%M%SZ}",
+            ])
         else:
-            next_day = day + timedelta(days=1)
-            date_line = (
-                f"DTSTART;VALUE=DATE:{day:%Y%m%d}\n"
-                f"DTEND;VALUE=DATE:{next_day:%Y%m%d}"
-            )
+            event.extend([
+                f"DTSTART;VALUE=DATE:{day:%Y%m%d}",
+                f"DTEND;VALUE=DATE:{(day + timedelta(days=1)):%Y%m%d}",
+            ])
 
-        title = f"{'🇫🇷 ' if 'France' in home + away else ''}{home} - {away}"
-        uid = str(abs(hash(key))) + "@ehf-euro-2026"
+        event.extend([
+            f"SUMMARY:{esc(title)}",
+            "DESCRIPTION:Women's EHF EURO 2026 - Source EHF",
+            "BEGIN:VALARM",
+            "TRIGGER:-PT15M",
+            "ACTION:DISPLAY",
+            "DESCRIPTION:Match dans 15 minutes",
+            "END:VALARM",
+            "END:VEVENT",
+        ])
 
-        events.append(
-            "BEGIN:VEVENT\n"
-            f"UID:{uid}\n"
-            f"DTSTAMP:{datetime.now(timezone.utc):%Y%m%dT%H%M%SZ}\n"
-            f"{date_line}\n"
-            f"SUMMARY:{escape_ics(title)}\n"
-            f"DESCRIPTION:{escape_ics('Women's EHF EURO 2026 - Source officielle EHF')}\n"
-            "BEGIN:VALARM\n"
-            "TRIGGER:-PT15M\n"
-            "ACTION:DISPLAY\n"
-            "DESCRIPTION:Match dans 15 minutes\n"
-            "END:VALARM\n"
-            "END:VEVENT"
-        )
+        events.append("\r\n".join(event))
 
     if len(events) < 10:
         raise RuntimeError(
-            f"Seulement {len(events)} matchs trouvés : "
-            "le calendrier n'a pas été remplacé."
+            f"Seulement {len(events)} rencontres trouvées. "
+            "Calendrier non publié."
         )
 
-    calendar = (
-        "BEGIN:VCALENDAR\n"
-        "VERSION:2.0\n"
-        "PRODID:-//EHF EURO 2026//FR\n"
-        "CALSCALE:GREGORIAN\n"
-        "METHOD:PUBLISH\n"
-        + "\n".join(events)
-        + "\nEND:VCALENDAR\n"
+    calendar = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "CALSCALE:GREGORIAN",
+        "PRODID:-//EHF EURO 2026//FR",
+        *events,
+        "END:VCALENDAR",
+    ]
+
+    Path("calendar.ics").write_text(
+        "\r\n".join(calendar) + "\r\n",
+        encoding="utf-8"
     )
 
-    Path("calendar.ics").write_text(calendar, encoding="utf-8")
-    print(f"Calendrier créé : {len(events)} matchs.")
+    print(f"Calendrier créé : {len(events)} rencontres.")
 
 if __name__ == "__main__":
     main()
